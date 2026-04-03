@@ -537,7 +537,7 @@
 		"autoprefixer": "^10.4.20",
 		"bcrypt": "^5.1.1",
 		"dotenv": "^17.2.3",
-		"electron": "^38.1.2",
+		"electron": "^39.8.4",
 		"jsdom": "^23.0.1",
 		"lodash-es": "^4.17.21",
 		"minizlib": "^2.1.2",
